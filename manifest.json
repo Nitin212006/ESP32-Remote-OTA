@@ -2,5 +2,5 @@
   "device_id": "ESP32-001",
   "version": "1.3.0",
   "firmware_url": "https://github.com/Nitin212006/ESP32-Remote-OTA/releases/download/v1.3.0/firmware_v1.3.0.bin",
-  "sha256": "CC514DA0F46936D9F0F602723A09C7808E5D635428E11058AE9444E24A186B12 "
+  "sha256": "CC514DA0F46936D9F0F602723A09C7808E5D635428E11058AE9444E24A186B12"
 }
